@@ -1,0 +1,7 @@
+streamlit>=1.68
+google-genai>=3.6
+python-dotenv>=1.0
+tzdata
+# 학습한 YOLO best.pt 모델을 불러올 때 사용합니다.
+ultralytics>=8.3,<9
+pillow
