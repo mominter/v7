@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+from ultralytics import YOLO
 
 import streamlit as st
 
